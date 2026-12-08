@@ -98,7 +98,7 @@ el misterio musical y desbloquear el desafío final.
 
 <!-- Agrega aquí las capturas de pantalla del videojuego -->
 
-## 🎬 Presentación del proyecto
+## 🎬 Video presentación del proyecto
 
 <!-- Agrega aquí el enlace al video de presentación, si deseas incluirlo -->
 
